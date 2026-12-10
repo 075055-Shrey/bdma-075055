@@ -1,0 +1,181 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Aarav Sharma",
+    "area": "Lajpat Nagar",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Aarav Gupta",
+    "area": "Rohini",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Aarav Verma",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Riya Sharma",
+    "area": "Dwarka",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Riya Gupta",
+    "area": "Lajpat Nagar",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Riya Verma",
+    "area": "Lajpat Nagar",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Kabir Sharma",
+    "area": "Pitampura",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Kabir Gupta",
+    "area": "Pitampura",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Kabir Verma",
+    "area": "Rohini",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Meera Sharma",
+    "area": "Rohini",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C011",
+    "name": "Meera Gupta",
+    "area": "Dwarka",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C012",
+    "name": "Meera Verma",
+    "area": "Pitampura",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C013",
+    "name": "Ishaan Sharma",
+    "area": "Pitampura",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C014",
+    "name": "Ishaan Gupta",
+    "area": "Lajpat Nagar",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C015",
+    "name": "Ishaan Verma",
+    "area": "Lajpat Nagar",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C016",
+    "name": "Ananya Sharma",
+    "area": "Janakpuri",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C017",
+    "name": "Ananya Gupta",
+    "area": "Janakpuri",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C018",
+    "name": "Ananya Verma",
+    "area": "Saket",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C019",
+    "name": "Dev Sharma",
+    "area": "Dwarka",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C020",
+    "name": "Dev Gupta",
+    "area": "Janakpuri",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C021",
+    "name": "Dev Verma",
+    "area": "Saket",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C022",
+    "name": "Sara Sharma",
+    "area": "Dwarka",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C023",
+    "name": "Sara Gupta",
+    "area": "Rohini",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C024",
+    "name": "Sara Verma",
+    "area": "Janakpuri",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C025",
+    "name": "Arjun Sharma",
+    "area": "Saket",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C026",
+    "name": "Arjun Gupta",
+    "area": "Pitampura",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C027",
+    "name": "Arjun Verma",
+    "area": "Rohini",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C028",
+    "name": "Diya Sharma",
+    "area": "Janakpuri",
+    "loyalty_tier": "Bronze"
+  },
+  {
+    "customer_id": "C029",
+    "name": "Diya Gupta",
+    "area": "Rohini",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C030",
+    "name": "Diya Verma",
+    "area": "Rohini",
+    "loyalty_tier": "Bronze"
+  }
+]
