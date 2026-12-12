@@ -1,0 +1,37 @@
+[
+  {
+    "$group": {
+      "_id": "$category",
+      "total_products": {
+        "$sum": 1
+      },
+      "average_price": {
+        "$avg": "$price"
+      },
+      "average_margin_percentage": {
+        "$avg": "$margin_percentage"
+      }
+    }
+  },
+  {
+    "$set": {
+      "average_price": {
+        "$round": [
+          "$average_price",
+          2
+        ]
+      },
+      "average_margin_percentage": {
+        "$round": [
+          "$average_margin_percentage",
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "average_margin_percentage": -1
+    }
+  }
+]

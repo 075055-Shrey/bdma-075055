@@ -1,0 +1,32 @@
+[
+  {
+    "$lookup": {
+      "from": "Products",
+      "localField": "product_id",
+      "foreignField": "product_id",
+      "as": "product_details"
+    }
+  },
+  {
+    "$unwind": "$product_details"
+  },
+  {
+    "$group": {
+      "_id": "$product_details.brand",
+      "total_stock_received": {
+        "$sum": "$stock_received"
+      },
+      "total_damaged_stock": {
+        "$sum": "$damaged_stock"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "total_damaged_stock": -1
+    }
+  },
+  {
+    "$limit": 10
+  }
+]

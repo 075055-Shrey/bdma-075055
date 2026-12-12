@@ -1,0 +1,44 @@
+[
+  {
+    "$lookup": {
+      "from": "Products",
+      "localField": "product_id",
+      "foreignField": "product_id",
+      "as": "product_details"
+    }
+  },
+  {
+    "$unwind": "$product_details"
+  },
+  {
+    "$group": {
+      "_id": "$product_details.category",
+      "total_damaged_units": {
+        "$sum": "$damaged_stock"
+      },
+      "estimated_damage_value": {
+        "$sum": {
+          "$multiply": [
+            "$damaged_stock",
+            "$product_details.price"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$set": {
+      "estimated_damage_value": {
+        "$round": [
+          "$estimated_damage_value",
+          2
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "estimated_damage_value": -1
+    }
+  }
+]

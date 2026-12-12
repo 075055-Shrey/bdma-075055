@@ -1,0 +1,26 @@
+[
+  {
+    "$group": {
+      "_id": {
+        "$dateToString": {
+          "format": "%Y-%m",
+          "date": "$date"
+        }
+      },
+      "total_stock_received": {
+        "$sum": "$stock_received"
+      },
+      "total_damaged_stock": {
+        "$sum": "$damaged_stock"
+      },
+      "total_records": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  }
+]

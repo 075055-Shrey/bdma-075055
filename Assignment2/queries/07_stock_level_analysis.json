@@ -1,0 +1,31 @@
+[
+  {
+    "$group": {
+      "_id": "$category",
+      "total_products": {
+        "$sum": 1
+      },
+      "total_min_stock_level": {
+        "$sum": "$min_stock_level"
+      },
+      "total_max_stock_level": {
+        "$sum": "$max_stock_level"
+      }
+    }
+  },
+  {
+    "$set": {
+      "stock_level_gap": {
+        "$subtract": [
+          "$total_max_stock_level",
+          "$total_min_stock_level"
+        ]
+      }
+    }
+  },
+  {
+    "$sort": {
+      "stock_level_gap": -1
+    }
+  }
+]
