@@ -1,0 +1,226 @@
+[
+  {
+    "product_id": "P7160",
+    "product_name": "Masala Chai",
+    "category": "Beverages",
+    "price_inr": "80",
+    "active": true
+  },
+  {
+    "product_id": "P1077",
+    "product_name": "Cold Coffee",
+    "category": "bevrages",
+    "price_inr": 160,
+    "active": true
+  },
+  {
+    "product_id": "P1435",
+    "product_name": "Cappuccino",
+    "category": "Beverages",
+    "price_inr": 150,
+    "active": true
+  },
+  {
+    "product_id": "P5983",
+    "product_name": "Espresso",
+    "category": "Beverages",
+    "price_inr": 110,
+    "active": true
+  },
+  {
+    "product_id": "P6308",
+    "product_name": "Iced Tea",
+    "category": "Beverages",
+    "price_inr": 130,
+    "active": true
+  },
+  {
+    "product_id": "P8289",
+    "product_name": "Hot Chocolate",
+    "category": "Beverages",
+    "price_inr": 175,
+    "active": true
+  },
+  {
+    "product_id": "P5851",
+    "product_name": "Lemon Soda",
+    "category": "Beverages",
+    "price_inr": 100,
+    "active": true
+  },
+  {
+    "product_id": "P1307",
+    "product_name": "Americano",
+    "category": "Beverages",
+    "price_inr": 125,
+    "active": true
+  },
+  {
+    "product_id": "P9639",
+    "product_name": "Veg Sandwich",
+    "category": "Snacks",
+    "price_inr": 140,
+    "active": true
+  },
+  {
+    "product_id": "P3573",
+    "product_name": "Paneer Sandwich",
+    "category": "Snacks",
+    "price_inr": 180,
+    "active": true
+  },
+  {
+    "product_id": "P9976",
+    "product_name": "French Fries",
+    "category": "Snacks",
+    "price_inr": 120,
+    "active": true
+  },
+  {
+    "product_id": "P8209",
+    "product_name": "Garlic Bread",
+    "category": "Snacks",
+    "price_inr": 145,
+    "active": true
+  },
+  {
+    "product_id": "P1159",
+    "product_name": "Veg Momos",
+    "category": "Snacks",
+    "price_inr": 130,
+    "active": true
+  },
+  {
+    "product_id": "P5431",
+    "product_name": "Paneer Roll",
+    "category": "Snacks",
+    "price_inr": 165,
+    "active": true
+  },
+  {
+    "product_id": "P6205",
+    "product_name": "Samosa Platter",
+    "category": "Snacks",
+    "price_inr": 95,
+    "active": true
+  },
+  {
+    "product_id": "P4069",
+    "product_name": "Corn Cheese Toast",
+    "category": "Snacks",
+    "price_inr": 155,
+    "active": true
+  },
+  {
+    "product_id": "P6800",
+    "product_name": "White Sauce Pasta",
+    "category": "Meals",
+    "price_inr": 240,
+    "active": true
+  },
+  {
+    "product_id": "P5255",
+    "product_name": "Arrabbiata Pasta",
+    "category": "Meals",
+    "price_inr": 220,
+    "active": true
+  },
+  {
+    "product_id": "P8038",
+    "product_name": "Margherita Pizza",
+    "category": "Meals",
+    "price_inr": 260,
+    "active": true
+  },
+  {
+    "product_id": "P9181",
+    "product_name": "Farmhouse Pizza",
+    "category": "Meals",
+    "price_inr": 310,
+    "active": true
+  },
+  {
+    "product_id": "P9042",
+    "product_name": "Veg Burger",
+    "category": "Meals",
+    "price_inr": 160,
+    "active": true
+  },
+  {
+    "product_id": "P3003",
+    "product_name": "Paneer Burger",
+    "category": "Meals",
+    "price_inr": 205,
+    "active": true
+  },
+  {
+    "product_id": "P7516",
+    "product_name": "Chole Kulche",
+    "category": "Meals",
+    "price_inr": 175,
+    "active": true
+  },
+  {
+    "product_id": "P5284",
+    "product_name": "Veg Noodles",
+    "category": "Meals",
+    "price_inr": 190,
+    "active": true
+  },
+  {
+    "product_id": "P6986",
+    "product_name": "Chocolate Brownie",
+    "category": "Desserts",
+    "price_inr": 145,
+    "active": true
+  },
+  {
+    "product_id": "P9432",
+    "product_name": "Vanilla Ice Cream",
+    "category": "Desserts",
+    "price_inr": 95,
+    "active": true
+  },
+  {
+    "product_id": "P9431",
+    "product_name": "Chocolate Muffin",
+    "category": "Desserts",
+    "price_inr": 115,
+    "active": true
+  },
+  {
+    "product_id": "P8564",
+    "product_name": "Waffle",
+    "category": "Desserts",
+    "price_inr": 220,
+    "active": true
+  },
+  {
+    "product_id": "P6721",
+    "product_name": "Cheesecake",
+    "category": "Desserts",
+    "price_inr": 250,
+    "active": true
+  },
+  {
+    "product_id": "P2594",
+    "product_name": "Gulab Jamun",
+    "category": "Desserts",
+    "price_inr": 85,
+    "active": true
+  },
+  {
+    "product_id": "P1435",
+    "product_name": "Cappuccino",
+    "category": "Beverages",
+    "price_inr": 150,
+    "active": true
+  },
+  {
+    "product_id": "P99999",
+    "product_name": "Invalid price sample",
+    "category": "Snacks",
+    "price_inr": -50,
+    "active": true
+  }
+]

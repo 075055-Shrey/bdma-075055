@@ -1,0 +1,112 @@
+[
+  {
+    "collection": "customers",
+    "reason": "Duplicate identifier",
+    "document": {
+      "customer_id": "C8153",
+      "name": "Varun Malhotra",
+      "locality": "Indirapuram",
+      "loyalty_tier": "Gold"
+    }
+  },
+  {
+    "collection": "customers",
+    "reason": "Missing required name",
+    "document": {
+      "customer_id": "C99999",
+      "name": "",
+      "locality": "Noida Sector 62",
+      "loyalty_tier": "Regular"
+    }
+  },
+  {
+    "collection": "products",
+    "reason": "Duplicate identifier",
+    "document": {
+      "product_id": "P1435",
+      "product_name": "Cappuccino",
+      "category": "Beverages",
+      "price_inr": 150,
+      "active": true
+    }
+  },
+  {
+    "collection": "products",
+    "reason": "Price outside valid range",
+    "document": {
+      "product_id": "P99999",
+      "product_name": "Invalid price sample",
+      "category": "Snacks",
+      "price_inr": -50,
+      "active": true
+    }
+  },
+  {
+    "collection": "orders",
+    "reason": "Duplicate identifier",
+    "document": {
+      "order_id": "O7459",
+      "customer_id": "C8444",
+      "order_date": {
+        "$date": "2026-11-13T00:00:00Z"
+      },
+      "channel": "Dine-in",
+      "payment": {
+        "method": "Cash",
+        "status": "Paid"
+      }
+    }
+  },
+  {
+    "collection": "orders",
+    "reason": "Broken customer reference",
+    "document": {
+      "order_id": "O99999",
+      "customer_id": "C00000",
+      "order_date": {
+        "$date": "2026-11-10T00:00:00Z"
+      },
+      "channel": "Dine-in",
+      "payment": {
+        "method": "Card",
+        "status": "Paid"
+      }
+    }
+  },
+  {
+    "collection": "order_items",
+    "reason": "Duplicate identifier",
+    "document": {
+      "item_id": "I4153",
+      "order_id": "O5630",
+      "product_id": "P5851",
+      "quantity": 3,
+      "unit_price_inr": 100,
+      "line_total_inr": 300
+    }
+  },
+  {
+    "collection": "order_items",
+    "reason": "Broken order or product reference",
+    "document": {
+      "item_id": "I99998",
+      "order_id": "O7331",
+      "product_id": "P00000",
+      "quantity": 3,
+      "unit_price_inr": 180,
+      "line_total_inr": 540
+    }
+  },
+  {
+    "collection": "order_items",
+    "reason": "Quantity outside valid range",
+    "document": {
+      "item_id": "I99999",
+      "order_id": "O7331",
+      "product_id": "P5851",
+      "quantity": 0,
+      "unit_price_inr": 100,
+      "line_total_inr": 0
+    }
+  }
+]

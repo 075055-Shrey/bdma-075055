@@ -1,0 +1,28 @@
+Collection,Field,Meaning,BSON type,Units,Allowed values,Missing allowed
+customers,_id,MongoDB-generated primary identifier,ObjectId,None,Unique ObjectId,Generated on insertion
+customers,customer_id,Business customer identifier,String,None,Unique C plus digits,No
+customers,name,Fictional customer name,String,None,Non-empty text,No
+customers,locality,Customer area,String,None,One of six generated NCR localities,No
+customers,loyalty_tier,Loyalty membership level,String,None,Regular / Silver / Gold,No
+products,_id,MongoDB-generated primary identifier,ObjectId,None,Unique ObjectId,Generated on insertion
+products,product_id,Business product identifier,String,None,Unique P plus digits,No
+products,product_name,Menu item name,String,None,Non-empty text,No
+products,category,Menu grouping,String,None,Beverages / Snacks / Meals / Desserts,No
+products,price_inr,Current menu unit price,Int32,INR,1 to 500,No
+products,active,Product available on menu,Boolean,None,true or false (all true in sample),No
+orders,_id,MongoDB-generated primary identifier,ObjectId,None,Unique ObjectId,Generated on insertion
+orders,order_id,Business order identifier,String,None,Unique O plus digits,No
+orders,customer_id,Reference to customers.customer_id,String,None,Existing customer ID,No
+orders,order_date,Order calendar date stored at midnight UTC,Date,Date,1–30 November 2026,No
+orders,channel,Order service channel,String,None,Dine-in / Takeaway,No
+orders,payment,Embedded payment information,Document,None,Contains method and status,No
+orders,payment.method,Payment mode,String,None,UPI / Cash / Card,No
+orders,payment.status,Payment completion status,String,None,Paid (all generated orders completed),No
+orders,note,Optional service instruction,String,None,No cutlery / Table service,Yes
+order_items,_id,MongoDB-generated primary identifier,ObjectId,None,Unique ObjectId,Generated on insertion
+order_items,item_id,Business line identifier,String,None,Unique I plus digits,No
+order_items,order_id,Reference to orders.order_id,String,None,Existing order ID,No
+order_items,product_id,Reference to products.product_id,String,None,Existing product ID,No
+order_items,quantity,Number of units ordered,Int32,Units,1–4,No
+order_items,unit_price_inr,Price at time of order,Int32,INR per unit,Positive integer matching menu price in this dataset,No
+order_items,line_total_inr,Line revenue,Int32,INR,Quantity multiplied by unit price,No

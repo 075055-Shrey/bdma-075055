@@ -1,0 +1,1821 @@
+[
+  {
+    "order_id": "O5630",
+    "customer_id": "C8386",
+    "order_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "note": "Table service"
+  },
+  {
+    "order_id": "O7331",
+    "customer_id": "C8153",
+    "order_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7459",
+    "customer_id": "C8444",
+    "order_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6449",
+    "customer_id": "C1682",
+    "order_date": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1294",
+    "customer_id": "C9422",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9278",
+    "customer_id": "C8744",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9733",
+    "customer_id": "C6663",
+    "order_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8951",
+    "customer_id": "C2639",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6363",
+    "customer_id": "C6193",
+    "order_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "note": "Table service"
+  },
+  {
+    "order_id": "O7031",
+    "customer_id": "C2372",
+    "order_date": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7722",
+    "customer_id": "C5115",
+    "order_date": {
+      "$date": "2026-11-24T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O2250",
+    "customer_id": "C5498",
+    "order_date": {
+      "$date": "2026-11-26T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7065",
+    "customer_id": "C9135",
+    "order_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3160",
+    "customer_id": "C6696",
+    "order_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1470",
+    "customer_id": "C8958",
+    "order_date": {
+      "$date": "2026-11-28T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7537",
+    "customer_id": "C5391",
+    "order_date": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9245",
+    "customer_id": "C7696",
+    "order_date": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O5713",
+    "customer_id": "C1450",
+    "order_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4199",
+    "customer_id": "C7196",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6811",
+    "customer_id": "C9871",
+    "order_date": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8351",
+    "customer_id": "C8582",
+    "order_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4092",
+    "customer_id": "C4254",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3343",
+    "customer_id": "C3157",
+    "order_date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9699",
+    "customer_id": "C4219",
+    "order_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5046",
+    "customer_id": "C3351",
+    "order_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "note": "Table service"
+  },
+  {
+    "order_id": "O1630",
+    "customer_id": "C5950",
+    "order_date": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7985",
+    "customer_id": "C9072",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8226",
+    "customer_id": "C3760",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6432",
+    "customer_id": "C8588",
+    "order_date": {
+      "$date": "2026-11-24T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8915",
+    "customer_id": "C1293",
+    "order_date": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4436",
+    "customer_id": "C6038",
+    "order_date": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1111",
+    "customer_id": "C1989",
+    "order_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8148",
+    "customer_id": "C2150",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "note": "Table service"
+  },
+  {
+    "order_id": "O6803",
+    "customer_id": "C1910",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O2349",
+    "customer_id": "C5427",
+    "order_date": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6921",
+    "customer_id": "C6306",
+    "order_date": {
+      "$date": "2026-11-28T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3542",
+    "customer_id": "C4189",
+    "order_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3493",
+    "customer_id": "C1949",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5129",
+    "customer_id": "C2477",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4465",
+    "customer_id": "C7769",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5180",
+    "customer_id": "C2952",
+    "order_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "note": "Table service"
+  },
+  {
+    "order_id": "O8988",
+    "customer_id": "C6036",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8021",
+    "customer_id": "C6941",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9165",
+    "customer_id": "C9559",
+    "order_date": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4046",
+    "customer_id": "C2875",
+    "order_date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7293",
+    "customer_id": "C8637",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3424",
+    "customer_id": "C5782",
+    "order_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7639",
+    "customer_id": "C5778",
+    "order_date": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3009",
+    "customer_id": "C4461",
+    "order_date": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O6639",
+    "customer_id": "C5018",
+    "order_date": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5035",
+    "customer_id": "C2477",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4562",
+    "customer_id": "C8588",
+    "order_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1216",
+    "customer_id": "C6696",
+    "order_date": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9755",
+    "customer_id": "C1450",
+    "order_date": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6891",
+    "customer_id": "C6941",
+    "order_date": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9233",
+    "customer_id": "C5115",
+    "order_date": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8818",
+    "customer_id": "C5498",
+    "order_date": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O5597",
+    "customer_id": "C7196",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8706",
+    "customer_id": "C8386",
+    "order_date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4552",
+    "customer_id": "C8588",
+    "order_date": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7054",
+    "customer_id": "C2477",
+    "order_date": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3245",
+    "customer_id": "C6941",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9907",
+    "customer_id": "C6038",
+    "order_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6630",
+    "customer_id": "C2952",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8360",
+    "customer_id": "C7696",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O1658",
+    "customer_id": "C4219",
+    "order_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4420",
+    "customer_id": "C6038",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7406",
+    "customer_id": "C3760",
+    "order_date": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5467",
+    "customer_id": "C2952",
+    "order_date": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6020",
+    "customer_id": "C9135",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1539",
+    "customer_id": "C4254",
+    "order_date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3580",
+    "customer_id": "C8153",
+    "order_date": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O2194",
+    "customer_id": "C9422",
+    "order_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O7286",
+    "customer_id": "C8744",
+    "order_date": {
+      "$date": "2026-11-26T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4878",
+    "customer_id": "C9135",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6352",
+    "customer_id": "C1910",
+    "order_date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3886",
+    "customer_id": "C6941",
+    "order_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9445",
+    "customer_id": "C7769",
+    "order_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1376",
+    "customer_id": "C6193",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4074",
+    "customer_id": "C6941",
+    "order_date": {
+      "$date": "2026-11-29T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8681",
+    "customer_id": "C2875",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O9454",
+    "customer_id": "C3157",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6943",
+    "customer_id": "C1949",
+    "order_date": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6625",
+    "customer_id": "C1293",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4038",
+    "customer_id": "C4219",
+    "order_date": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6501",
+    "customer_id": "C7769",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9522",
+    "customer_id": "C6306",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3507",
+    "customer_id": "C5115",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1866",
+    "customer_id": "C2477",
+    "order_date": {
+      "$date": "2026-11-28T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O1924",
+    "customer_id": "C1293",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7086",
+    "customer_id": "C9072",
+    "order_date": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4162",
+    "customer_id": "C5950",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5478",
+    "customer_id": "C3157",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3813",
+    "customer_id": "C1682",
+    "order_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3578",
+    "customer_id": "C7196",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4304",
+    "customer_id": "C3351",
+    "order_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3972",
+    "customer_id": "C5950",
+    "order_date": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O7151",
+    "customer_id": "C4461",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O2955",
+    "customer_id": "C5782",
+    "order_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9625",
+    "customer_id": "C5018",
+    "order_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5825",
+    "customer_id": "C7696",
+    "order_date": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8807",
+    "customer_id": "C1989",
+    "order_date": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8006",
+    "customer_id": "C9135",
+    "order_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4353",
+    "customer_id": "C9559",
+    "order_date": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3571",
+    "customer_id": "C5391",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O2223",
+    "customer_id": "C3157",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7395",
+    "customer_id": "C8153",
+    "order_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3074",
+    "customer_id": "C9135",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7006",
+    "customer_id": "C9422",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3248",
+    "customer_id": "C6306",
+    "order_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8623",
+    "customer_id": "C7196",
+    "order_date": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4675",
+    "customer_id": "C9422",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5565",
+    "customer_id": "C6036",
+    "order_date": {
+      "$date": "2026-11-30T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O4275",
+    "customer_id": "C1949",
+    "order_date": {
+      "$date": "2026-11-24T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1472",
+    "customer_id": "C6036",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9474",
+    "customer_id": "C7696",
+    "order_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8258",
+    "customer_id": "C2875",
+    "order_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1318",
+    "customer_id": "C9871",
+    "order_date": {
+      "$date": "2026-11-27T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7604",
+    "customer_id": "C6193",
+    "order_date": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O2896",
+    "customer_id": "C8582",
+    "order_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3036",
+    "customer_id": "C4219",
+    "order_date": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "note": "Table service"
+  },
+  {
+    "order_id": "O3510",
+    "customer_id": "C8958",
+    "order_date": {
+      "$date": "2026-11-08T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O2245",
+    "customer_id": "C8153",
+    "order_date": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9739",
+    "customer_id": "C7196",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1863",
+    "customer_id": "C1989",
+    "order_date": {
+      "$date": "2026-11-27T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6675",
+    "customer_id": "C7196",
+    "order_date": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1844",
+    "customer_id": "C8744",
+    "order_date": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4529",
+    "customer_id": "C4254",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3989",
+    "customer_id": "C4189",
+    "order_date": {
+      "$date": "2026-11-21T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "note": "Table service"
+  },
+  {
+    "order_id": "O3193",
+    "customer_id": "C2372",
+    "order_date": {
+      "$date": "2026-11-30T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O2085",
+    "customer_id": "C6038",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8465",
+    "customer_id": "C1910",
+    "order_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4483",
+    "customer_id": "C9135",
+    "order_date": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6111",
+    "customer_id": "C1949",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O2035",
+    "customer_id": "C2150",
+    "order_date": {
+      "$date": "2026-11-28T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3530",
+    "customer_id": "C9422",
+    "order_date": {
+      "$date": "2026-11-26T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8727",
+    "customer_id": "C3351",
+    "order_date": {
+      "$date": "2026-11-23T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "note": "Table service"
+  },
+  {
+    "order_id": "O7675",
+    "customer_id": "C8444",
+    "order_date": {
+      "$date": "2026-11-22T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O5106",
+    "customer_id": "C6036",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O3033",
+    "customer_id": "C1910",
+    "order_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1339",
+    "customer_id": "C8958",
+    "order_date": {
+      "$date": "2026-11-28T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O7968",
+    "customer_id": "C8386",
+    "order_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8533",
+    "customer_id": "C8582",
+    "order_date": {
+      "$date": "2026-11-27T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O1266",
+    "customer_id": "C6663",
+    "order_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O6504",
+    "customer_id": "C9422",
+    "order_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    },
+    "note": "No cutlery"
+  },
+  {
+    "order_id": "O4528",
+    "customer_id": "C5115",
+    "order_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O8337",
+    "customer_id": "C4254",
+    "order_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "channel": "Takeaway",
+    "payment": {
+      "method": "Cash",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O4710",
+    "customer_id": "C6663",
+    "order_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9988",
+    "customer_id": "C6193",
+    "order_date": {
+      "$date": "2026-11-25T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    }
+  },
+  {
+    "order_id": "O9476",
+    "customer_id": "C5778",
+    "order_date": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "channel": "Dine-in",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    }
+  }
+]

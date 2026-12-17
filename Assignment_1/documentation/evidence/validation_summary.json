@@ -1,0 +1,31 @@
+{
+  "collections": {
+    "customers": {
+      "raw": 52,
+      "removed": 2,
+      "corrected": 1,
+      "cleaned": 50
+    },
+    "products": {
+      "raw": 32,
+      "removed": 2,
+      "corrected": 2,
+      "cleaned": 30
+    },
+    "orders": {
+      "raw": 152,
+      "removed": 2,
+      "corrected": 2,
+      "cleaned": 150
+    },
+    "order_items": {
+      "raw": 303,
+      "removed": 3,
+      "corrected": 1,
+      "cleaned": 300
+    }
+  },
+  "checks": "PASS: unique IDs; required fields; category labels; dates; numeric types; ranges; references; two items per order; line totals and prices",
+  "optional_note_missing": 131,
+  "source": "Python validation of cleaned JSON, not MongoDB execution"
+}

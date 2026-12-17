@@ -1,0 +1,136 @@
+{
+  "note": "Expected results calculated independently from JSON with Python. Not actual MongoDB outputs.",
+  "Q1_counts": {
+    "customers": 50,
+    "products": 30,
+    "orders": 150,
+    "order_items": 300
+  },
+  "Q2_beverages": [
+    {
+      "product_name": "Americano",
+      "category": "Beverages"
+    },
+    {
+      "product_name": "Cappuccino",
+      "category": "Beverages"
+    },
+    {
+      "product_name": "Cold Coffee",
+      "category": "Beverages"
+    },
+    {
+      "product_name": "Espresso",
+      "category": "Beverages"
+    },
+    {
+      "product_name": "Hot Chocolate",
+      "category": "Beverages"
+    },
+    {
+      "product_name": "Iced Tea",
+      "category": "Beverages"
+    },
+    {
+      "product_name": "Lemon Soda",
+      "category": "Beverages"
+    },
+    {
+      "product_name": "Masala Chai",
+      "category": "Beverages"
+    }
+  ],
+  "Q3_top5": [
+    {
+      "product_name": "Farmhouse Pizza",
+      "price_inr": 310
+    },
+    {
+      "product_name": "Margherita Pizza",
+      "price_inr": 260
+    },
+    {
+      "product_name": "Cheesecake",
+      "price_inr": 250
+    },
+    {
+      "product_name": "White Sauce Pasta",
+      "price_inr": 240
+    },
+    {
+      "product_name": "Arrabbiata Pasta",
+      "price_inr": 220
+    }
+  ],
+  "Q4_UPI_takeaway": 37,
+  "Q5_first_week": 47,
+  "Q6_orders_with_customer": [
+    {
+      "order_id": "O1111",
+      "customer_name": "Kabir Singh",
+      "channel": "Dine-in"
+    },
+    {
+      "order_id": "O1216",
+      "customer_name": "Kiara Jain",
+      "channel": "Takeaway"
+    },
+    {
+      "order_id": "O1266",
+      "customer_name": "Kiara Malhotra",
+      "channel": "Takeaway"
+    },
+    {
+      "order_id": "O1294",
+      "customer_name": "Aarav Kapoor",
+      "channel": "Takeaway"
+    },
+    {
+      "order_id": "O1318",
+      "customer_name": "Saanvi Singh",
+      "channel": "Takeaway"
+    }
+  ],
+  "Q7_lines_with_product": [
+    {
+      "item_id": "I1020",
+      "order_id": "O6639",
+      "product_name": "Farmhouse Pizza",
+      "quantity": 2,
+      "line_total_inr": 620
+    },
+    {
+      "item_id": "I1053",
+      "order_id": "O4046",
+      "product_name": "Cold Coffee",
+      "quantity": 1,
+      "line_total_inr": 160
+    },
+    {
+      "item_id": "I1078",
+      "order_id": "O3813",
+      "product_name": "Chole Kulche",
+      "quantity": 1,
+      "line_total_inr": 175
+    },
+    {
+      "item_id": "I1087",
+      "order_id": "O9233",
+      "product_name": "Garlic Bread",
+      "quantity": 1,
+      "line_total_inr": 145
+    },
+    {
+      "item_id": "I1095",
+      "order_id": "O1863",
+      "product_name": "Iced Tea",
+      "quantity": 3,
+      "line_total_inr": 390
+    }
+  ],
+  "Q8_broken_refs": {
+    "order_customer": 0,
+    "item_order": 0,
+    "item_product": 0
+  }
+}

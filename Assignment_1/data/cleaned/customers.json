@@ -1,0 +1,302 @@
+[
+  {
+    "customer_id": "C8386",
+    "name": "Vihaan Mehta",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C8153",
+    "name": "Varun Malhotra",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C8444",
+    "name": "Ananya Malhotra",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C1682",
+    "name": "Rohan Sethi",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C9422",
+    "name": "Aarav Kapoor",
+    "locality": "Noida Sector 62",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C8744",
+    "name": "Dev Singh",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C6663",
+    "name": "Kiara Malhotra",
+    "locality": "Greater Noida",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C2639",
+    "name": "Riya Jain",
+    "locality": "Greater Noida",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C6193",
+    "name": "Dev Sharma",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C2372",
+    "name": "Isha Kapoor",
+    "locality": "Greater Noida",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C5115",
+    "name": "Diya Kapoor",
+    "locality": "Greater Noida",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C5498",
+    "name": "Neha Sethi",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C9135",
+    "name": "Karan Kapoor",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C6696",
+    "name": "Kiara Jain",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C8958",
+    "name": "Kiara Sharma",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C5391",
+    "name": "Aditi Malhotra",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C7696",
+    "name": "Vihaan Sethi",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C1450",
+    "name": "Diya Verma",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C7196",
+    "name": "Karan Bhatia",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C9871",
+    "name": "Saanvi Singh",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C8582",
+    "name": "Saanvi Verma",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C4254",
+    "name": "Varun Bhatia",
+    "locality": "Noida Sector 62",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C3157",
+    "name": "Tara Kapoor",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C4219",
+    "name": "Neha Gupta",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C3351",
+    "name": "Saanvi Jain",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C5950",
+    "name": "Riya Malhotra",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C9072",
+    "name": "Naina Jain",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C3760",
+    "name": "Karan Singh",
+    "locality": "Greater Noida",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C8588",
+    "name": "Kiara Singh",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C1293",
+    "name": "Ananya Verma",
+    "locality": "Noida Sector 62",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C6038",
+    "name": "Naina Verma",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C1989",
+    "name": "Kabir Singh",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C2150",
+    "name": "Isha Jain",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C1910",
+    "name": "Kabir Kapoor",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C5427",
+    "name": "Diya Sharma",
+    "locality": "Greater Noida",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C6306",
+    "name": "Sameer Malhotra",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C4189",
+    "name": "Karan Sethi",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C1949",
+    "name": "Sameer Bhatia",
+    "locality": "Noida Sector 62",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C2477",
+    "name": "Aarav Sharma",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C7769",
+    "name": "Kiara Gupta",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C2952",
+    "name": "Riya Verma",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C6036",
+    "name": "Arjun Jain",
+    "locality": "Indirapuram",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C6941",
+    "name": "Rohan Bhatia",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Regular"
+  },
+  {
+    "customer_id": "C9559",
+    "name": "Varun Sharma",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C2875",
+    "name": "Diya Sethi",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C8637",
+    "name": "Varun Gupta",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C5782",
+    "name": "Ananya Jain",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Silver"
+  },
+  {
+    "customer_id": "C5778",
+    "name": "Arjun Gupta",
+    "locality": "Noida Sector 18",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C4461",
+    "name": "Kiara Sethi",
+    "locality": "Noida Sector 137",
+    "loyalty_tier": "Gold"
+  },
+  {
+    "customer_id": "C5018",
+    "name": "Arjun Verma",
+    "locality": "Noida Sector 144",
+    "loyalty_tier": "Gold"
+  }
+]
